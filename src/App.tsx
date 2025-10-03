@@ -3,7 +3,7 @@ import "./App.css";
 function App() {
   return (
     <>
-      <h3>This is Hanif's react app</h3>
+      <h3>This is My's react app</h3>
     </>
   );
 }
